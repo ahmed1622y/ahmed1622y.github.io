@@ -1,28 +1,26 @@
 {
   "files": {
-    "main.css": "/static/css/main.c7768cde.css",
-    "main.js": "/static/js/main.35c00b62.js",
-    "static/media/auth.jpeg": "/static/media/auth.f6561684e40380c5013b.jpeg",
+    "main.css": "/static/css/main.28b2086c.css",
+    "main.js": "/static/js/main.6f655688.js",
     "static/media/me.png": "/static/media/me.5a54ef30bd6de07c4236.png",
-    "static/media/laptop.png": "/static/media/laptop.904862db970a76923865.png",
-    "static/media/couch.png": "/static/media/couch.cde3aaca6073767110f8.png",
-    "static/media/mobile.png": "/static/media/mobile.f4db2d1c2aabd04cd835.png",
-    "static/media/textme.png": "/static/media/textme.acbb2d5099c23eb1746b.png",
+    "static/media/rdf.jpg": "/static/media/rdf.347e043c9ddc209aed1e.jpg",
+    "static/media/baya.jpg": "/static/media/baya.be770afe997215b94c27.jpg",
+    "static/media/zunko.jpg": "/static/media/zunko.b58ef7f4bdfa032f0faf.jpg",
+    "static/media/lingo.jpg": "/static/media/lingo.9dfca23f3e13c85cd42a.jpg",
     "static/media/SofiaProRegular.ttf": "/static/media/SofiaProRegular.703c94a1fd7b1b94369f.ttf",
-    "static/media/chatText.png": "/static/media/chatText.6bc88d44141ee69e52e5.png",
+    "static/media/ayacorp.jpg": "/static/media/ayacorp.b7a6047d9a6e088c3cb2.jpg",
     "static/media/SofiaProRegular.woff": "/static/media/SofiaProRegular.081d8f0408bc6c2fcf21.woff",
-    "static/media/textSign.png": "/static/media/textSign.988102c8f1bbfe3b6660.png",
     "static/media/SofiaProRegular.woff2": "/static/media/SofiaProRegular.af28a38e6c60b07e332e.woff2",
     "static/media/react-native.png": "/static/media/react-native.8d272661f766fed79562.png",
     "static/media/react.png": "/static/media/react.2fb163a999bdd4b8cc97.png",
     "static/media/Sql.png": "/static/media/Sql.4a4970c26adcc5115374.png",
     "static/media/ya.svg": "/static/media/ya.b6d1a12ca14b495be839a67b7dc36a6b.svg",
     "index.html": "/index.html",
-    "main.c7768cde.css.map": "/static/css/main.c7768cde.css.map",
-    "main.35c00b62.js.map": "/static/js/main.35c00b62.js.map"
+    "main.28b2086c.css.map": "/static/css/main.28b2086c.css.map",
+    "main.6f655688.js.map": "/static/js/main.6f655688.js.map"
   },
   "entrypoints": [
-    "static/css/main.c7768cde.css",
-    "static/js/main.35c00b62.js"
+    "static/css/main.28b2086c.css",
+    "static/js/main.6f655688.js"
   ]
 }
