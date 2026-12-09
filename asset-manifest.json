@@ -1,9 +1,9 @@
 {
   "files": {
     "main.css": "/static/css/main.9304ad3a.css",
-    "main.js": "/static/js/main.e493a5cd.js",
+    "main.js": "/static/js/main.d27ff3dd.js",
     "static/css/470.71770666.chunk.css": "/static/css/470.71770666.chunk.css",
-    "static/js/470.af78d8d2.chunk.js": "/static/js/470.af78d8d2.chunk.js",
+    "static/js/470.09397fb8.chunk.js": "/static/js/470.09397fb8.chunk.js",
     "static/css/18.4b01b77c.chunk.css": "/static/css/18.4b01b77c.chunk.css",
     "static/js/18.341483ba.chunk.js": "/static/js/18.341483ba.chunk.js",
     "static/css/202.bfb200b4.chunk.css": "/static/css/202.bfb200b4.chunk.css",
@@ -32,9 +32,9 @@
     "static/media/baya-800.webp": "/static/media/baya-800.4b2f41f2caca73c607d5.webp",
     "static/media/moda5raty-1-600.webp": "/static/media/moda5raty-1-600.32bde8e936286aaea83e.webp",
     "static/media/ayacorp-1280.webp": "/static/media/ayacorp-1280.5ab71ca075b9ce87d4ab.webp",
-    "static/media/ourstocks-m-600.webp": "/static/media/ourstocks-m-600.0faa81a64d8302f629ef.webp",
     "static/media/rdf-640.webp": "/static/media/rdf-640.fc6d806be11306a67663.webp",
     "static/media/rdf-800.avif": "/static/media/rdf-800.2c3e05bacbd54c1f2204.avif",
+    "static/media/ourstocks-m-600.webp": "/static/media/ourstocks-m-600.ada5c811c3517d4ae1ba.webp",
     "static/media/zunko-m-600.avif": "/static/media/zunko-m-600.0395af0a75f4c403a1f2.avif",
     "static/media/zunko-1280.avif": "/static/media/zunko-1280.6405c03926fee5adcd9a.avif",
     "static/media/moda5raty-2-600.webp": "/static/media/moda5raty-2-600.b74fc4780c57db680948.webp",
@@ -65,8 +65,8 @@
     "static/media/wdemoda-3-600.webp": "/static/media/wdemoda-3-600.3317713fc32b3b3bdfb8.webp",
     "static/media/baya-640.avif": "/static/media/baya-640.efe7450251f0ee9387de.avif",
     "static/media/lingo-800.avif": "/static/media/lingo-800.71b3e2cc701e12893d80.avif",
+    "static/media/ourstocks-m-600.avif": "/static/media/ourstocks-m-600.5793c85177a0e23df4a4.avif",
     "static/media/moda5raty-1-600.avif": "/static/media/moda5raty-1-600.8b6b6ac495770e496ed0.avif",
-    "static/media/ourstocks-m-600.avif": "/static/media/ourstocks-m-600.db032aea8ca683d5d1cc.avif",
     "static/media/saharat-1-600.avif": "/static/media/saharat-1-600.1b6645eafa1f844d21f0.avif",
     "static/media/wdemoda-1-300.avif": "/static/media/wdemoda-1-300.b17c1f78b4bfea1c6222.avif",
     "static/media/ayacorp-1280.avif": "/static/media/ayacorp-1280.bb4eee006b770d06f8c0.avif",
@@ -80,7 +80,7 @@
     "static/media/wdemoda-2-300.webp": "/static/media/wdemoda-2-300.8c5fefdb90f79a076e16.webp",
     "static/media/zunko-m-300.avif": "/static/media/zunko-m-300.3b6b56c8c0ec6ba9c914.avif",
     "static/media/moda5raty-1-300.webp": "/static/media/moda5raty-1-300.21f12a2812b3aa74c360.webp",
-    "static/media/ourstocks-m-300.webp": "/static/media/ourstocks-m-300.76a78b4be07fb1f28eaa.webp",
+    "static/media/ourstocks-m-300.webp": "/static/media/ourstocks-m-300.cda22f159804e8a2c73b.webp",
     "static/media/saharat-3-600.avif": "/static/media/saharat-3-600.66535b207c204abb37ad.avif",
     "static/media/moda5raty-3-600.webp": "/static/media/moda5raty-3-600.682cee87462305f8d5ca.webp",
     "static/media/moda5raty-2-300.webp": "/static/media/moda5raty-2-300.193bf398d19ed949d1d1.webp",
@@ -100,7 +100,7 @@
     "static/media/saharat-3-300.webp": "/static/media/saharat-3-300.203eb8c591273c2ed9b6.webp",
     "static/media/moda5raty-1-300.avif": "/static/media/moda5raty-1-300.a3b888198d40d6b6ced4.avif",
     "static/media/ourstocks-800.avif": "/static/media/ourstocks-800.1d65d1fd08670ec03f0e.avif",
-    "static/media/ourstocks-m-300.avif": "/static/media/ourstocks-m-300.a5f11a2c315502ced979.avif",
+    "static/media/ourstocks-m-300.avif": "/static/media/ourstocks-m-300.e1bc0d4fc67a82df37d4.avif",
     "static/media/moda5raty-2-300.avif": "/static/media/moda5raty-2-300.ccaf508aa7884ddd99f5.avif",
     "static/media/wdemoda-3-300.webp": "/static/media/wdemoda-3-300.1a4d6eeb1cb096070ce2.webp",
     "static/media/moda5raty-3-600.avif": "/static/media/moda5raty-3-600.fb475dd374742539713c.avif",
@@ -115,9 +115,9 @@
     "static/media/ya.svg": "/static/media/ya.1402f041940de33666b752e8d5389365.svg",
     "static/media/moda5raty-3-300.avif": "/static/media/moda5raty-3-300.9644c91019d8d0c427b3.avif",
     "main.9304ad3a.css.map": "/static/css/main.9304ad3a.css.map",
-    "main.e493a5cd.js.map": "/static/js/main.e493a5cd.js.map",
+    "main.d27ff3dd.js.map": "/static/js/main.d27ff3dd.js.map",
     "470.71770666.chunk.css.map": "/static/css/470.71770666.chunk.css.map",
-    "470.af78d8d2.chunk.js.map": "/static/js/470.af78d8d2.chunk.js.map",
+    "470.09397fb8.chunk.js.map": "/static/js/470.09397fb8.chunk.js.map",
     "18.4b01b77c.chunk.css.map": "/static/css/18.4b01b77c.chunk.css.map",
     "18.341483ba.chunk.js.map": "/static/js/18.341483ba.chunk.js.map",
     "202.bfb200b4.chunk.css.map": "/static/css/202.bfb200b4.chunk.css.map",
@@ -130,6 +130,6 @@
   },
   "entrypoints": [
     "static/css/main.9304ad3a.css",
-    "static/js/main.e493a5cd.js"
+    "static/js/main.d27ff3dd.js"
   ]
 }
