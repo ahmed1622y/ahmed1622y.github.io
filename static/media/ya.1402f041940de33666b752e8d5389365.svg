@@ -19,7 +19,7 @@
  			}
  		100% {
 		    transform: scale(1);
-			fill:rgba(0, 98, 255,1);
+			fill:rgba(30, 92, 73,1);
   			}
 	}
 	@keyframes fadeIn {
@@ -30,7 +30,7 @@
  		}
  		100% {
 			transform: translateY(0px);
-			fill:rgba(0, 98, 255,1);
+			fill:rgba(30, 92, 73,1);
 			opacity: 1;
   		}
 	} -->
